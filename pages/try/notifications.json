@@ -44,6 +44,21 @@
       "kind": "suggested-counter",
       "section": "flock-cameras/national-security",
       "subscriber": 1
+    },
+    {
+      "kind": "position",
+      "section": "flock-cameras/uncategorized",
+      "subscriber": 1
+    },
+    {
+      "kind": "questions",
+      "section": "flock-cameras/uncategorized",
+      "subscriber": 1
+    },
+    {
+      "kind": "suggested-counter",
+      "section": "flock-cameras/uncategorized",
+      "subscriber": 1
     }
   ]
 }
