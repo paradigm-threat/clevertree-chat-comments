@@ -1,0 +1,7 @@
+{
+  "booted": false,
+  "class": "gpu.vs2.xlargeplusplus-sjc",
+  "cloud_api_called": false,
+  "decommission": "deleteSpotNodePool name=clevertree-chat-comments org=paradigmthreat region=us-west-sjc-1\ndeleteCloudspace name=clevertree-chat-comments org=paradigmthreat region=us-west-sjc-1\n",
+  "wake": "createCloudspace name=clevertree-chat-comments org=paradigmthreat region=us-west-sjc-1\ncreateSpotNodePool name=clevertree-chat-comments class=gpu.vs2.xlargeplusplus-sjc region=us-west-sjc-1 price=$0.15/hr\n"
+}
