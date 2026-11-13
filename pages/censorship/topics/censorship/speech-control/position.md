@@ -1,1 +1,1 @@
-Governments and platforms are closing encryption, reporting, and ordinary speech.
+Speech and reporting are being closed by platforms or states.

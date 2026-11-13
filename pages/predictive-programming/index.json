@@ -11,17 +11,17 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
           "comment": "10",
-          "confidence": "low",
+          "confidence": "high",
           "keys": [
-            "story-seeding"
+            "other"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -31,7 +31,7 @@
             "other"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -41,7 +41,7 @@
             "other"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -51,7 +51,7 @@
             "other"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -61,7 +61,7 @@
             "other"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -71,7 +71,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -81,7 +81,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -91,7 +91,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -101,7 +101,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -111,7 +111,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -121,7 +121,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -131,17 +131,17 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
           "comment": "14",
-          "confidence": "low",
+          "confidence": "high",
           "keys": [
-            "story-seeding"
+            "other"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -151,7 +151,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -161,7 +161,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -171,7 +171,7 @@
             "other"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -181,7 +181,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -191,7 +191,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -201,7 +201,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -211,7 +211,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -221,7 +221,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -231,7 +231,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -241,7 +241,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -251,7 +251,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -261,7 +261,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -271,7 +271,7 @@
             "other"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -281,7 +281,7 @@
             "other"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -291,7 +291,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -301,7 +301,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -311,7 +311,7 @@
             "other"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -321,7 +321,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -331,7 +331,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -341,17 +341,17 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
           "comment": "33",
-          "confidence": "low",
+          "confidence": "high",
           "keys": [
-            "story-seeding"
+            "other"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -361,7 +361,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -371,7 +371,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -381,7 +381,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -391,17 +391,17 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
           "comment": "38",
-          "confidence": "low",
+          "confidence": "high",
           "keys": [
-            "story-seeding"
+            "other"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -411,7 +411,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -421,7 +421,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -431,7 +431,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -441,7 +441,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -451,7 +451,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -461,7 +461,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -471,7 +471,7 @@
             "other"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -481,7 +481,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -491,7 +491,7 @@
             "other"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -501,7 +501,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -511,7 +511,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -521,7 +521,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -531,7 +531,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -541,7 +541,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -551,7 +551,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -561,7 +561,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -571,7 +571,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -581,7 +581,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -591,7 +591,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -601,7 +601,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -611,7 +611,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -621,7 +621,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -631,7 +631,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -641,7 +641,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -651,7 +651,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -661,7 +661,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -671,7 +671,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -681,7 +681,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -691,7 +691,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -701,7 +701,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -711,7 +711,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -721,7 +721,7 @@
             "other"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -731,7 +731,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -741,7 +741,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -751,7 +751,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -761,7 +761,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -771,7 +771,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -781,7 +781,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -791,7 +791,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -801,7 +801,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -811,7 +811,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -821,7 +821,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -831,7 +831,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -841,7 +841,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -851,7 +851,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -861,7 +861,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -871,7 +871,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -881,7 +881,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -891,7 +891,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -901,7 +901,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -911,7 +911,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -921,7 +921,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -931,7 +931,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -941,7 +941,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -951,7 +951,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -961,7 +961,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -971,7 +971,7 @@
             "other"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -981,7 +981,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -991,7 +991,7 @@
             "other"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -1001,7 +1001,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -1011,17 +1011,17 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
           "comment": "94",
-          "confidence": "low",
+          "confidence": "high",
           "keys": [
-            "story-seeding"
+            "other"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -1031,7 +1031,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -1041,7 +1041,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -1051,7 +1051,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -1061,7 +1061,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -1071,7 +1071,7 @@
             "story-seeding"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -1079,19 +1079,19 @@
           "created": false,
           "key": "stories-entertain",
           "kind": "suggestion",
-          "rule": "default"
+          "rule": "posted"
         },
         {
           "confidence": "low",
           "key": "other",
           "kind": "summary",
-          "rule": "default"
+          "rule": "posted"
         },
         {
           "confidence": "low",
           "key": "story-seeding",
           "kind": "summary",
-          "rule": "default"
+          "rule": "posted"
         }
       ],
       "history": {},

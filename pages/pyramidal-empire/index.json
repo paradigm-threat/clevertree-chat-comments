@@ -11,7 +11,7 @@
             "other"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -21,7 +21,7 @@
             "other"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -31,7 +31,7 @@
             "other"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -41,7 +41,7 @@
             "other"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -51,7 +51,7 @@
             "other"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -61,23 +61,27 @@
             "other"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
           "comment": "15",
           "confidence": "low",
-          "keys": [],
+          "keys": [
+            "other"
+          ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
           "comment": "16",
           "confidence": "low",
-          "keys": [],
+          "keys": [
+            "other"
+          ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -87,82 +91,89 @@
             "other"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
           "comment": "3",
           "confidence": "low",
-          "keys": [],
+          "keys": [
+            "other"
+          ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
           "comment": "4",
           "confidence": "low",
-          "keys": [],
+          "keys": [
+            "other"
+          ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
           "comment": "5",
           "confidence": "low",
-          "keys": [],
+          "keys": [
+            "other"
+          ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
           "comment": "6",
-          "confidence": "low",
-          "keys": [],
+          "confidence": "high",
+          "keys": [
+            "other"
+          ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
           "comment": "7",
           "confidence": "low",
-          "keys": [],
+          "keys": [
+            "other"
+          ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
           "comment": "8",
           "confidence": "low",
-          "keys": [],
+          "keys": [
+            "other"
+          ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
           "comment": "9",
           "confidence": "low",
-          "keys": [],
+          "keys": [
+            "other"
+          ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
           "confidence": "low",
           "key": "other",
           "kind": "summary",
-          "rule": "default"
-        },
-        {
-          "confidence": "low",
-          "key": "uncategorized",
-          "kind": "summary",
-          "rule": "default"
+          "rule": "posted"
         }
       ],
       "history": {},
       "subtopics": [
-        "other",
-        "uncategorized"
+        "other"
       ]
     }
   }

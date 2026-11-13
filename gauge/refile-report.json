@@ -1,0 +1,384 @@
+{
+  "pages": [
+    {
+      "page": "5g",
+      "n": 7,
+      "keys": {
+        "infra-rollout": 2,
+        "other": 5
+      },
+      "asked": true
+    },
+    {
+      "page": "censorship",
+      "n": 159,
+      "keys": {
+        "other": 28,
+        "speech-control": 131
+      },
+      "asked": false
+    },
+    {
+      "page": "chronology",
+      "n": 68,
+      "keys": {
+        "other": 18,
+        "rewritten-past": 50
+      },
+      "asked": false
+    },
+    {
+      "page": "communism",
+      "n": 29,
+      "keys": {
+        "other": 21,
+        "party-state": 8
+      },
+      "asked": false
+    },
+    {
+      "page": "controlled-opposition",
+      "n": 142,
+      "keys": {
+        "managed-dissent": 117,
+        "other": 25
+      },
+      "asked": false
+    },
+    {
+      "page": "cosmology",
+      "n": 107,
+      "keys": {
+        "other": 21,
+        "saturnian-cosmos": 86
+      },
+      "asked": false
+    },
+    {
+      "page": "deep-state",
+      "n": 218,
+      "keys": {
+        "bloodline-rule": 191,
+        "other": 27
+      },
+      "asked": false
+    },
+    {
+      "page": "development",
+      "n": 44,
+      "keys": {
+        "other": 44
+      },
+      "asked": false
+    },
+    {
+      "page": "ech-in-time",
+      "n": 7,
+      "keys": {
+        "other": 7
+      },
+      "asked": false
+    },
+    {
+      "page": "election",
+      "n": 144,
+      "keys": {
+        "other": 14,
+        "stolen-count": 130
+      },
+      "asked": false
+    },
+    {
+      "page": "forgotten-future",
+      "n": 4,
+      "keys": {
+        "other": 4
+      },
+      "asked": false
+    },
+    {
+      "page": "general",
+      "n": 1390,
+      "keys": {
+        "block-the-sun": 1,
+        "debt-rule": 2,
+        "flat-earth": 3,
+        "great-reset": 3,
+        "hidden-technology": 8,
+        "managed-war": 52,
+        "other": 1310,
+        "shot-depopulation": 6,
+        "speech-control": 3,
+        "stolen-count": 2
+      },
+      "asked": true
+    },
+    {
+      "page": "genocide",
+      "n": 362,
+      "keys": {
+        "conquest-kill": 299,
+        "eugenics-harm": 9,
+        "other": 42,
+        "pesticide-poison": 12
+      },
+      "asked": true
+    },
+    {
+      "page": "geoengineering",
+      "n": 27,
+      "keys": {
+        "block-the-sun": 20,
+        "other": 7
+      },
+      "asked": false
+    },
+    {
+      "page": "giants-and-faeries",
+      "n": 9,
+      "keys": {
+        "other": 9
+      },
+      "asked": false
+    },
+    {
+      "page": "hollow-earth",
+      "n": 19,
+      "keys": {
+        "inner-earth": 10,
+        "other": 9
+      },
+      "asked": true
+    },
+    {
+      "page": "maps",
+      "n": 12,
+      "keys": {
+        "flat-earth": 2,
+        "other": 10
+      },
+      "asked": true
+    },
+    {
+      "page": "mars",
+      "n": 94,
+      "keys": {
+        "earth-from-mars": 81,
+        "other": 13
+      },
+      "asked": false
+    },
+    {
+      "page": "memes",
+      "n": 122,
+      "keys": {
+        "other": 119,
+        "shot-depopulation": 3
+      },
+      "asked": false
+    },
+    {
+      "page": "mind-control",
+      "n": 90,
+      "keys": {
+        "mkultra-program": 67,
+        "other": 23
+      },
+      "asked": true
+    },
+    {
+      "page": "mudflood",
+      "n": 81,
+      "keys": {
+        "mudflood-reset": 68,
+        "other": 13
+      },
+      "asked": false
+    },
+    {
+      "page": "nukes",
+      "n": 49,
+      "keys": {
+        "nuclear-hoax": 37,
+        "other": 12
+      },
+      "asked": false
+    },
+    {
+      "page": "off-topic",
+      "n": 66,
+      "keys": {
+        "other": 66
+      },
+      "asked": false
+    },
+    {
+      "page": "philadelphia-experiment",
+      "n": 8,
+      "keys": {
+        "experiment-hoax": 1,
+        "other": 4,
+        "ship-displaced": 3
+      },
+      "asked": false
+    },
+    {
+      "page": "planned-obsolescence",
+      "n": 12,
+      "keys": {
+        "other": 12
+      },
+      "asked": false
+    },
+    {
+      "page": "podcasts",
+      "n": 21,
+      "keys": {
+        "other": 21
+      },
+      "asked": false
+    },
+    {
+      "page": "predictive-programming",
+      "n": 107,
+      "keys": {
+        "other": 18,
+        "story-seeding": 89
+      },
+      "asked": true
+    },
+    {
+      "page": "pyramidal-empire",
+      "n": 16,
+      "keys": {
+        "other": 16
+      },
+      "asked": false
+    },
+    {
+      "page": "reset-agenda",
+      "n": 85,
+      "keys": {
+        "great-reset": 78,
+        "other": 7
+      },
+      "asked": false
+    },
+    {
+      "page": "rus-horde-tartaria",
+      "n": 30,
+      "keys": {
+        "other": 7,
+        "tartary-reset": 23
+      },
+      "asked": true
+    },
+    {
+      "page": "science-fiction",
+      "n": 21,
+      "keys": {
+        "other": 8,
+        "space-staged": 13
+      },
+      "asked": true
+    },
+    {
+      "page": "songwalker",
+      "n": 4,
+      "keys": {
+        "other": 4
+      },
+      "asked": false
+    },
+    {
+      "page": "suppressed-tech",
+      "n": 220,
+      "keys": {
+        "hidden-technology": 203,
+        "other": 17
+      },
+      "asked": false
+    },
+    {
+      "page": "telepathy",
+      "n": 21,
+      "keys": {
+        "other": 7,
+        "senses-only": 1,
+        "thought-readable": 13
+      },
+      "asked": true
+    },
+    {
+      "page": "town-square",
+      "n": 44,
+      "keys": {
+        "flat-earth": 2,
+        "other": 42
+      },
+      "asked": false
+    },
+    {
+      "page": "traffic",
+      "n": 22,
+      "keys": {
+        "other": 6,
+        "trafficking-trade": 16
+      },
+      "asked": true
+    },
+    {
+      "page": "transvestigation",
+      "n": 74,
+      "keys": {
+        "gender-campaign": 62,
+        "other": 12
+      },
+      "asked": false
+    },
+    {
+      "page": "unexplained",
+      "n": 8,
+      "keys": {
+        "other": 8
+      },
+      "asked": false
+    },
+    {
+      "page": "usury",
+      "n": 174,
+      "keys": {
+        "debt-rule": 160,
+        "other": 14
+      },
+      "asked": false
+    },
+    {
+      "page": "vaccine-population-control",
+      "n": 770,
+      "keys": {
+        "other": 66,
+        "shot-depopulation": 704
+      },
+      "asked": false
+    },
+    {
+      "page": "war",
+      "n": 455,
+      "keys": {
+        "managed-war": 216,
+        "other": 239
+      },
+      "asked": true
+    },
+    {
+      "page": "zombies-vampires",
+      "n": 60,
+      "keys": {
+        "occult-undead": 45,
+        "other": 15
+      },
+      "asked": true
+    }
+  ]
+}

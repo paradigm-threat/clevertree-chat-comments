@@ -1,1 +1,1 @@
-Usury and centralized banking are how conquered places are held.
+Usury and centralized banking hold conquered places.

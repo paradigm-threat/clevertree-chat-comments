@@ -11,7 +11,7 @@
             "block-the-sun"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -21,7 +21,7 @@
             "block-the-sun"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -31,7 +31,7 @@
             "block-the-sun"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -41,7 +41,7 @@
             "block-the-sun"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -51,7 +51,7 @@
             "block-the-sun"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -61,7 +61,7 @@
             "block-the-sun"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -71,7 +71,7 @@
             "block-the-sun"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -81,7 +81,7 @@
             "block-the-sun"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -91,7 +91,7 @@
             "block-the-sun"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -101,7 +101,7 @@
             "block-the-sun"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -111,7 +111,7 @@
             "block-the-sun"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -121,7 +121,7 @@
             "other"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -131,7 +131,7 @@
             "other"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -141,7 +141,7 @@
             "other"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -151,7 +151,7 @@
             "other"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -161,7 +161,7 @@
             "other"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -171,7 +171,7 @@
             "block-the-sun"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -181,7 +181,7 @@
             "other"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -191,7 +191,7 @@
             "block-the-sun"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -201,7 +201,7 @@
             "block-the-sun"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -211,7 +211,7 @@
             "block-the-sun"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -221,7 +221,7 @@
             "block-the-sun"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -231,7 +231,7 @@
             "block-the-sun"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -241,7 +241,7 @@
             "block-the-sun"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -251,7 +251,7 @@
             "block-the-sun"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -261,7 +261,7 @@
             "other"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -271,7 +271,7 @@
             "block-the-sun"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -279,19 +279,19 @@
           "created": false,
           "key": "weather-natural",
           "kind": "suggestion",
-          "rule": "default"
+          "rule": "posted"
         },
         {
-          "confidence": "high",
+          "confidence": "low",
           "key": "block-the-sun",
           "kind": "summary",
-          "rule": "default"
+          "rule": "posted"
         },
         {
           "confidence": "low",
           "key": "other",
           "kind": "summary",
-          "rule": "default"
+          "rule": "posted"
         }
       ],
       "history": {},

@@ -1,1 +1,1 @@
-Some posts say the useful map is a flat azimuthal earth.
+The useful map is treated as a flat azimuthal earth.

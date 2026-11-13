@@ -11,23 +11,27 @@
             "other"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
           "comment": "2",
           "confidence": "low",
-          "keys": [],
+          "keys": [
+            "other"
+          ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
           "comment": "3",
           "confidence": "low",
-          "keys": [],
+          "keys": [
+            "other"
+          ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -37,7 +41,7 @@
             "other"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -47,7 +51,7 @@
             "other"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -57,15 +61,17 @@
             "other"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
           "comment": "7",
           "confidence": "low",
-          "keys": [],
+          "keys": [
+            "other"
+          ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -75,34 +81,29 @@
             "other"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
           "comment": "9",
           "confidence": "low",
-          "keys": [],
+          "keys": [
+            "other"
+          ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
           "confidence": "low",
           "key": "other",
           "kind": "summary",
-          "rule": "default"
-        },
-        {
-          "confidence": "low",
-          "key": "uncategorized",
-          "kind": "summary",
-          "rule": "default"
+          "rule": "posted"
         }
       ],
       "history": {},
       "subtopics": [
-        "other",
-        "uncategorized"
+        "other"
       ]
     }
   }

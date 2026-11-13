@@ -11,7 +11,7 @@
             "trafficking-trade"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -21,7 +21,7 @@
             "trafficking-trade"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -31,7 +31,7 @@
             "trafficking-trade"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -41,7 +41,7 @@
             "trafficking-trade"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -51,7 +51,7 @@
             "trafficking-trade"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -61,7 +61,7 @@
             "trafficking-trade"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -71,7 +71,7 @@
             "other"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -81,7 +81,7 @@
             "other"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -91,7 +91,7 @@
             "other"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -101,7 +101,7 @@
             "other"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -111,17 +111,17 @@
             "trafficking-trade"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
           "comment": "2",
-          "confidence": "low",
+          "confidence": "high",
           "keys": [
-            "trafficking-trade"
+            "other"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -131,7 +131,7 @@
             "trafficking-trade"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -141,7 +141,7 @@
             "trafficking-trade"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -151,7 +151,7 @@
             "trafficking-trade"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -161,7 +161,7 @@
             "trafficking-trade"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -171,7 +171,7 @@
             "trafficking-trade"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -181,7 +181,7 @@
             "trafficking-trade"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -191,7 +191,7 @@
             "other"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -201,7 +201,7 @@
             "trafficking-trade"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -211,7 +211,7 @@
             "trafficking-trade"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -221,7 +221,7 @@
             "trafficking-trade"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -229,19 +229,19 @@
           "created": false,
           "key": "sting-reporting",
           "kind": "suggestion",
-          "rule": "default"
+          "rule": "posted"
         },
         {
           "confidence": "low",
           "key": "other",
           "kind": "summary",
-          "rule": "default"
+          "rule": "posted"
         },
         {
           "confidence": "low",
           "key": "trafficking-trade",
           "kind": "summary",
-          "rule": "default"
+          "rule": "posted"
         }
       ],
       "history": {},

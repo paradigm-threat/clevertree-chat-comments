@@ -1,1 +1,1 @@
-Resets are repeated on purpose so the same class can reissue the world.
+Resets are repeated so the same class can reissue the world.

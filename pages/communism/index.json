@@ -11,23 +11,27 @@
             "other"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
           "comment": "10",
           "confidence": "low",
-          "keys": [],
+          "keys": [
+            "other"
+          ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
           "comment": "11",
           "confidence": "low",
-          "keys": [],
+          "keys": [
+            "other"
+          ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -37,7 +41,7 @@
             "party-state"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -47,7 +51,7 @@
             "party-state"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -57,23 +61,27 @@
             "other"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
           "comment": "15",
           "confidence": "low",
-          "keys": [],
+          "keys": [
+            "other"
+          ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
           "comment": "16",
           "confidence": "low",
-          "keys": [],
+          "keys": [
+            "other"
+          ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -83,7 +91,7 @@
             "party-state"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -93,7 +101,7 @@
             "party-state"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -103,15 +111,17 @@
             "party-state"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
           "comment": "2",
           "confidence": "low",
-          "keys": [],
+          "keys": [
+            "other"
+          ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -121,39 +131,47 @@
             "party-state"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
           "comment": "21",
           "confidence": "low",
-          "keys": [],
+          "keys": [
+            "other"
+          ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
           "comment": "22",
           "confidence": "low",
-          "keys": [],
+          "keys": [
+            "other"
+          ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
           "comment": "23",
           "confidence": "low",
-          "keys": [],
+          "keys": [
+            "other"
+          ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
           "comment": "24",
           "confidence": "low",
-          "keys": [],
+          "keys": [
+            "other"
+          ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -163,7 +181,7 @@
             "other"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -173,7 +191,7 @@
             "other"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -183,7 +201,7 @@
             "other"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -193,7 +211,7 @@
             "other"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -203,33 +221,37 @@
             "other"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
           "comment": "3",
-          "confidence": "low",
-          "keys": [],
+          "confidence": "high",
+          "keys": [
+            "other"
+          ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
           "comment": "4",
           "confidence": "high",
           "keys": [
-            "party-state"
+            "other"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
           "comment": "5",
           "confidence": "low",
-          "keys": [],
+          "keys": [
+            "other"
+          ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -239,15 +261,17 @@
             "party-state"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
           "comment": "7",
-          "confidence": "low",
-          "keys": [],
+          "confidence": "high",
+          "keys": [
+            "other"
+          ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -257,15 +281,17 @@
             "party-state"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
           "comment": "9",
           "confidence": "low",
-          "keys": [],
+          "keys": [
+            "other"
+          ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": ""
         },
         {
@@ -273,32 +299,25 @@
           "created": false,
           "key": "party-delivered",
           "kind": "suggestion",
-          "rule": "default"
+          "rule": "posted"
         },
         {
           "confidence": "low",
           "key": "other",
           "kind": "summary",
-          "rule": "default"
+          "rule": "posted"
         },
         {
           "confidence": "high",
           "key": "party-state",
           "kind": "summary",
-          "rule": "default"
-        },
-        {
-          "confidence": "low",
-          "key": "uncategorized",
-          "kind": "summary",
-          "rule": "default"
+          "rule": "posted"
         }
       ],
       "history": {},
       "subtopics": [
         "other",
-        "party-state",
-        "uncategorized"
+        "party-state"
       ]
     }
   }

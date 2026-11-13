@@ -1,4 +1,3 @@
 # Questions
 
-- 3 posts stayed uncategorized. They do not form one distinct argument, so no key was minted. Should they stay uncategorized?
-- 4 posts are filed under `other`. They are not one argument. Should a later batch keep them there?
+- `5g` now has claim-shaped sub-axes. Should any of these be renamed or merged?
