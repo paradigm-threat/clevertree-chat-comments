@@ -1,0 +1,114 @@
+{
+  "old_keys": {},
+  "pointers": {},
+  "topics": {
+    "philadelphia-experiment": {
+      "decisions": [
+        {
+          "comment": "1",
+          "confidence": "high",
+          "keys": [
+            "ship-displaced"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "2",
+          "confidence": "high",
+          "keys": [
+            "ship-displaced"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "3",
+          "confidence": "high",
+          "keys": [
+            "ship-displaced"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "4",
+          "confidence": "high",
+          "keys": [
+            "other"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "5",
+          "confidence": "high",
+          "keys": [
+            "other"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "6",
+          "confidence": "high",
+          "keys": [
+            "other"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "7",
+          "confidence": "high",
+          "keys": [
+            "other"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "8",
+          "confidence": "high",
+          "keys": [
+            "experiment-hoax"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "confidence": "high",
+          "key": "experiment-hoax",
+          "kind": "summary",
+          "rule": "default"
+        },
+        {
+          "confidence": "low",
+          "key": "other",
+          "kind": "summary",
+          "rule": "default"
+        },
+        {
+          "confidence": "high",
+          "key": "ship-displaced",
+          "kind": "summary",
+          "rule": "default"
+        }
+      ],
+      "history": {},
+      "subtopics": [
+        "experiment-hoax",
+        "other",
+        "ship-displaced"
+      ]
+    }
+  }
+}

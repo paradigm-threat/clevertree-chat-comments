@@ -1,0 +1,304 @@
+{
+  "old_keys": {},
+  "pointers": {},
+  "topics": {
+    "geoengineering": {
+      "decisions": [
+        {
+          "comment": "1",
+          "confidence": "high",
+          "keys": [
+            "block-the-sun"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "10",
+          "confidence": "high",
+          "keys": [
+            "block-the-sun"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "11",
+          "confidence": "high",
+          "keys": [
+            "block-the-sun"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "12",
+          "confidence": "high",
+          "keys": [
+            "block-the-sun"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "13",
+          "confidence": "high",
+          "keys": [
+            "block-the-sun"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "14",
+          "confidence": "high",
+          "keys": [
+            "block-the-sun"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "15",
+          "confidence": "high",
+          "keys": [
+            "block-the-sun"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "16",
+          "confidence": "high",
+          "keys": [
+            "block-the-sun"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "17",
+          "confidence": "high",
+          "keys": [
+            "block-the-sun"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "18",
+          "confidence": "high",
+          "keys": [
+            "block-the-sun"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "19",
+          "confidence": "high",
+          "keys": [
+            "block-the-sun"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "2",
+          "confidence": "high",
+          "keys": [
+            "other"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "20",
+          "confidence": "high",
+          "keys": [
+            "other"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "21",
+          "confidence": "high",
+          "keys": [
+            "other"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "22",
+          "confidence": "high",
+          "keys": [
+            "other"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "23",
+          "confidence": "high",
+          "keys": [
+            "other"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "24",
+          "confidence": "high",
+          "keys": [
+            "block-the-sun"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "25",
+          "confidence": "high",
+          "keys": [
+            "other"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "26",
+          "confidence": "high",
+          "keys": [
+            "block-the-sun"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "27",
+          "confidence": "high",
+          "keys": [
+            "block-the-sun"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "3",
+          "confidence": "high",
+          "keys": [
+            "block-the-sun"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "4",
+          "confidence": "high",
+          "keys": [
+            "block-the-sun"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "5",
+          "confidence": "high",
+          "keys": [
+            "block-the-sun"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "6",
+          "confidence": "high",
+          "keys": [
+            "block-the-sun"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "7",
+          "confidence": "high",
+          "keys": [
+            "block-the-sun"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "8",
+          "confidence": "high",
+          "keys": [
+            "other"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "9",
+          "confidence": "high",
+          "keys": [
+            "block-the-sun"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "confidence": "high",
+          "created": false,
+          "key": "weather-natural",
+          "kind": "suggestion",
+          "rule": "default"
+        },
+        {
+          "confidence": "high",
+          "key": "block-the-sun",
+          "kind": "summary",
+          "rule": "default"
+        },
+        {
+          "confidence": "low",
+          "key": "other",
+          "kind": "summary",
+          "rule": "default"
+        }
+      ],
+      "history": {},
+      "subtopics": [
+        "block-the-sun",
+        "other"
+      ]
+    }
+  }
+}

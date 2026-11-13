@@ -1,0 +1,7734 @@
+{
+  "old_keys": {},
+  "pointers": {},
+  "topics": {
+    "vaccine-population-control": {
+      "decisions": [
+        {
+          "comment": "1",
+          "confidence": "high",
+          "keys": [
+            "other"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "10",
+          "confidence": "high",
+          "keys": [
+            "other"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "100",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "101",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "102",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "103",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "104",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "105",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "106",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "107",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "108",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "109",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "11",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "110",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "111",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "112",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "113",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "114",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "115",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "116",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "117",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "118",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "119",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "12",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "120",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "121",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "122",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "123",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "124",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "125",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "126",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "127",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "128",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "129",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "13",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "130",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "131",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "132",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "133",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "134",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "135",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "136",
+          "confidence": "high",
+          "keys": [
+            "other"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "137",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "138",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "139",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "14",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "140",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "141",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "142",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "143",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "144",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "145",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "146",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "147",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "148",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "149",
+          "confidence": "high",
+          "keys": [
+            "other"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "15",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "150",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "151",
+          "confidence": "high",
+          "keys": [
+            "other"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "152",
+          "confidence": "high",
+          "keys": [
+            "other"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "153",
+          "confidence": "high",
+          "keys": [
+            "other"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "154",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "155",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "156",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "157",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "158",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "159",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "16",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "160",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "161",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "162",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "163",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "164",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "165",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "166",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "167",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "168",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "169",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "17",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "170",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "171",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "172",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "173",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "174",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "175",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "176",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "177",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "178",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "179",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "18",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "180",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "181",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "182",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "183",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "184",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "185",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "186",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "187",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "188",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "189",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "19",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "190",
+          "confidence": "high",
+          "keys": [
+            "other"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "191",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "192",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "193",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "194",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "195",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "196",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "197",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "198",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "199",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "2",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "20",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "200",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "201",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "202",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "203",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "204",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "205",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "206",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "207",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "208",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "209",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "21",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "210",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "211",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "212",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "213",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "214",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "215",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "216",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "217",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "218",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "219",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "22",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "220",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "221",
+          "confidence": "high",
+          "keys": [
+            "other"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "222",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "223",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "224",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "225",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "226",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "227",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "228",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "229",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "23",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "230",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "231",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "232",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "233",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "234",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "235",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "236",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "237",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "238",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "239",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "24",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "240",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "241",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "242",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "243",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "244",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "245",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "246",
+          "confidence": "high",
+          "keys": [
+            "other"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "247",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "248",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "249",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "25",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "250",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "251",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "252",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "253",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "254",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "255",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "256",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "257",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "258",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "259",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "26",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "260",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "261",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "262",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "263",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "264",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "265",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "266",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "267",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "268",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "269",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "27",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "270",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "271",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "272",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "273",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "274",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "275",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "276",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "277",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "278",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "279",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "28",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "280",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "281",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "282",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "283",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "284",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "285",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "286",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "287",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "288",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "289",
+          "confidence": "high",
+          "keys": [
+            "other"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "29",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "290",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "291",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "292",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "293",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "294",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "295",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "296",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "297",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "298",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "299",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "3",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "30",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "300",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "301",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "302",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "303",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "304",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "305",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "306",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "307",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "308",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "309",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "31",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "310",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "311",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "312",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "313",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "314",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "315",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "316",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "317",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "318",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "319",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "32",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "320",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "321",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "322",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "323",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "324",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "325",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "326",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "327",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "328",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "329",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "33",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "330",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "331",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "332",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "333",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "334",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "335",
+          "confidence": "high",
+          "keys": [
+            "other"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "336",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "337",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "338",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "339",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "34",
+          "confidence": "high",
+          "keys": [
+            "other"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "340",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "341",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "342",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "343",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "344",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "345",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "346",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "347",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "348",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "349",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "35",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "350",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "351",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "352",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "353",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "354",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "355",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "356",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "357",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "358",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "359",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "36",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "360",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "361",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "362",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "363",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "364",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "365",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "366",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "367",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "368",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "369",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "37",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "370",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "371",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "372",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "373",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "374",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "375",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "376",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "377",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "378",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "379",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "38",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "380",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "381",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "382",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "383",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "384",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "385",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "386",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "387",
+          "confidence": "high",
+          "keys": [
+            "other"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "388",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "389",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "39",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "390",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "391",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "392",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "393",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "394",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "395",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "396",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "397",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "398",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "399",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "4",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "40",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "400",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "401",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "402",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "403",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "404",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "405",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "406",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "407",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "408",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "409",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "41",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "410",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "411",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "412",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "413",
+          "confidence": "high",
+          "keys": [
+            "other"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "414",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "415",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "416",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "417",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "418",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "419",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "42",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "420",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "421",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "422",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "423",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "424",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "425",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "426",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "427",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "428",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "429",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "43",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "430",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "431",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "432",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "433",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "434",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "435",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "436",
+          "confidence": "high",
+          "keys": [
+            "other"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "437",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "438",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "439",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "44",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "440",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "441",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "442",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "443",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "444",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "445",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "446",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "447",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "448",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "449",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "45",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "450",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "451",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "452",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "453",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "454",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "455",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "456",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "457",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "458",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "459",
+          "confidence": "high",
+          "keys": [
+            "other"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "46",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "460",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "461",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "462",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "463",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "464",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "465",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "466",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "467",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "468",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "469",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "47",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "470",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "471",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "472",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "473",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "474",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "475",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "476",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "477",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "478",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "479",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "48",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "480",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "481",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "482",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "483",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "484",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "485",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "486",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "487",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "488",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "489",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "49",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "490",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "491",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "492",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "493",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "494",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "495",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "496",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "497",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "498",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "499",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "5",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "50",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "500",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "501",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "502",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "503",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "504",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "505",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "506",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "507",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "508",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "509",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "51",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "510",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "511",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "512",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "513",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "514",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "515",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "516",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "517",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "518",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "519",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "52",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "520",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "521",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "522",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "523",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "524",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "525",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "526",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "527",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "528",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "529",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "53",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "530",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "531",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "532",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "533",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "534",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "535",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "536",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "537",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "538",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "539",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "54",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "540",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "541",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "542",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "543",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "544",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "545",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "546",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "547",
+          "confidence": "high",
+          "keys": [
+            "other"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "548",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "549",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "55",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "550",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "551",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "552",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "553",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "554",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "555",
+          "confidence": "high",
+          "keys": [
+            "other"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "556",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "557",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "558",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "559",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "56",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "560",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "561",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "562",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "563",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "564",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "565",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "566",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "567",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "568",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "569",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "57",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "570",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "571",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "572",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "573",
+          "confidence": "high",
+          "keys": [
+            "other"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "574",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "575",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "576",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "577",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "578",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "579",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "58",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "580",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "581",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "582",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "583",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "584",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "585",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "586",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "587",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "588",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "589",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "59",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "590",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "591",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "592",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "593",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "594",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "595",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "596",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "597",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "598",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "599",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "6",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "60",
+          "confidence": "high",
+          "keys": [
+            "other"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "600",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "601",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "602",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "603",
+          "confidence": "high",
+          "keys": [
+            "other"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "604",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "605",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "606",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "607",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "608",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "609",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "61",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "610",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "611",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "612",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "613",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "614",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "615",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "616",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "617",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "618",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "619",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "62",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "620",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "621",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "622",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "623",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "624",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "625",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "626",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "627",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "628",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "629",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "63",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "630",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "631",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "632",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "633",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "634",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "635",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "636",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "637",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "638",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "639",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "64",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "640",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "641",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "642",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "643",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "644",
+          "confidence": "high",
+          "keys": [
+            "other"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "645",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "646",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "647",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "648",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "649",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "65",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "650",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "651",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "652",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "653",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "654",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "655",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "656",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "657",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "658",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "659",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "66",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "660",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "661",
+          "confidence": "high",
+          "keys": [
+            "other"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "662",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "663",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "664",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "665",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "666",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "667",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "668",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "669",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "67",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "670",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "671",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "672",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "673",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "674",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "675",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "676",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "677",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "678",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "679",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "68",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "680",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "681",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "682",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "683",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "684",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "685",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "686",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "687",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "688",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "689",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "69",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "690",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "691",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "692",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "693",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "694",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "695",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "696",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "697",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "698",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "699",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "7",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "70",
+          "confidence": "high",
+          "keys": [
+            "other"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "700",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "701",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "702",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "703",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "704",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "705",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "706",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "707",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "708",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "709",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "71",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "710",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "711",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "712",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "713",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "714",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "715",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "716",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "717",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "718",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "719",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "72",
+          "confidence": "high",
+          "keys": [
+            "other"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "720",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "721",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "722",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "723",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "724",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "725",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "726",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "727",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "728",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "729",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "73",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "730",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "731",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "732",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "733",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "734",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "735",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "736",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "737",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "738",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "739",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "74",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "740",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "741",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "742",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "743",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "744",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "745",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "746",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "747",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "748",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "749",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "75",
+          "confidence": "high",
+          "keys": [
+            "other"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "750",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "751",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "752",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "753",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "754",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "755",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "756",
+          "confidence": "high",
+          "keys": [
+            "other"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "757",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "758",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "759",
+          "confidence": "high",
+          "keys": [
+            "other"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "76",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "760",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "761",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "762",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "763",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "764",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "765",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "766",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "767",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "768",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "769",
+          "confidence": "high",
+          "keys": [
+            "other"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "77",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "770",
+          "confidence": "high",
+          "keys": [
+            "other"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "78",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "79",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "8",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "80",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "81",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "82",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "83",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "84",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "85",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "86",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "87",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "88",
+          "confidence": "high",
+          "keys": [
+            "other"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "89",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "9",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "90",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "91",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "92",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "93",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "94",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "95",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "96",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "97",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "98",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "99",
+          "confidence": "high",
+          "keys": [
+            "shot-depopulation"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "confidence": "high",
+          "created": false,
+          "key": "shots-protect",
+          "kind": "suggestion",
+          "rule": "default"
+        },
+        {
+          "confidence": "low",
+          "key": "other",
+          "kind": "summary",
+          "rule": "default"
+        },
+        {
+          "confidence": "high",
+          "key": "shot-depopulation",
+          "kind": "summary",
+          "rule": "default"
+        }
+      ],
+      "history": {},
+      "subtopics": [
+        "other",
+        "shot-depopulation"
+      ]
+    }
+  }
+}

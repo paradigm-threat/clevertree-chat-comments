@@ -1,0 +1,90 @@
+{
+  "old_keys": {},
+  "pointers": {},
+  "topics": {
+    "ech-in-time": {
+      "decisions": [
+        {
+          "comment": "1",
+          "confidence": "low",
+          "keys": [
+            "other"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "2",
+          "confidence": "high",
+          "keys": [
+            "other"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "3",
+          "confidence": "high",
+          "keys": [
+            "other"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "4",
+          "confidence": "high",
+          "keys": [
+            "other"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "5",
+          "confidence": "high",
+          "keys": [
+            "other"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "6",
+          "confidence": "high",
+          "keys": [
+            "other"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "7",
+          "confidence": "low",
+          "keys": [
+            "other"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "confidence": "low",
+          "key": "other",
+          "kind": "summary",
+          "rule": "default"
+        }
+      ],
+      "history": {},
+      "subtopics": [
+        "other"
+      ]
+    }
+  }
+}

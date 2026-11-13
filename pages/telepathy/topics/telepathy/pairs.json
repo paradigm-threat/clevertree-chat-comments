@@ -1,0 +1,12 @@
+{
+  "confidence": "high",
+  "links": [],
+  "pairs": [
+    [
+      "senses-only",
+      "thought-readable"
+    ]
+  ],
+  "read": "senses-only is paired with thought-readable.",
+  "rule": "default"
+}

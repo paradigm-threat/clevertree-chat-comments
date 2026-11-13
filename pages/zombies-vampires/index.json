@@ -1,0 +1,634 @@
+{
+  "old_keys": {},
+  "pointers": {},
+  "topics": {
+    "zombies-vampires": {
+      "decisions": [
+        {
+          "comment": "1",
+          "confidence": "high",
+          "keys": [
+            "other"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "10",
+          "confidence": "high",
+          "keys": [
+            "other"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "11",
+          "confidence": "low",
+          "keys": [
+            "occult-undead"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "12",
+          "confidence": "low",
+          "keys": [
+            "occult-undead"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "13",
+          "confidence": "low",
+          "keys": [
+            "occult-undead"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "14",
+          "confidence": "low",
+          "keys": [
+            "occult-undead"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "15",
+          "confidence": "high",
+          "keys": [
+            "other"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "16",
+          "confidence": "low",
+          "keys": [
+            "occult-undead"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "17",
+          "confidence": "low",
+          "keys": [
+            "occult-undead"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "18",
+          "confidence": "low",
+          "keys": [
+            "occult-undead"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "19",
+          "confidence": "low",
+          "keys": [
+            "occult-undead"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "2",
+          "confidence": "low",
+          "keys": [
+            "occult-undead"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "20",
+          "confidence": "low",
+          "keys": [
+            "occult-undead"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "21",
+          "confidence": "low",
+          "keys": [
+            "occult-undead"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "22",
+          "confidence": "low",
+          "keys": [
+            "occult-undead"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "23",
+          "confidence": "low",
+          "keys": [
+            "occult-undead"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "24",
+          "confidence": "high",
+          "keys": [
+            "other"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "25",
+          "confidence": "low",
+          "keys": [
+            "occult-undead"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "26",
+          "confidence": "low",
+          "keys": [
+            "occult-undead"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "27",
+          "confidence": "low",
+          "keys": [
+            "occult-undead"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "28",
+          "confidence": "low",
+          "keys": [
+            "occult-undead"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "29",
+          "confidence": "low",
+          "keys": [
+            "occult-undead"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "3",
+          "confidence": "low",
+          "keys": [
+            "occult-undead"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "30",
+          "confidence": "low",
+          "keys": [
+            "occult-undead"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "31",
+          "confidence": "low",
+          "keys": [
+            "occult-undead"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "32",
+          "confidence": "low",
+          "keys": [
+            "occult-undead"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "33",
+          "confidence": "low",
+          "keys": [
+            "occult-undead"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "34",
+          "confidence": "low",
+          "keys": [
+            "occult-undead"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "35",
+          "confidence": "low",
+          "keys": [
+            "occult-undead"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "36",
+          "confidence": "low",
+          "keys": [
+            "occult-undead"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "37",
+          "confidence": "high",
+          "keys": [
+            "other"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "38",
+          "confidence": "low",
+          "keys": [
+            "occult-undead"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "39",
+          "confidence": "low",
+          "keys": [
+            "occult-undead"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "4",
+          "confidence": "low",
+          "keys": [
+            "occult-undead"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "40",
+          "confidence": "low",
+          "keys": [
+            "occult-undead"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "41",
+          "confidence": "high",
+          "keys": [
+            "other"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "42",
+          "confidence": "low",
+          "keys": [
+            "occult-undead"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "43",
+          "confidence": "low",
+          "keys": [
+            "occult-undead"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "44",
+          "confidence": "low",
+          "keys": [
+            "occult-undead"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "45",
+          "confidence": "low",
+          "keys": [
+            "occult-undead"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "46",
+          "confidence": "low",
+          "keys": [
+            "occult-undead"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "47",
+          "confidence": "low",
+          "keys": [
+            "occult-undead"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "48",
+          "confidence": "low",
+          "keys": [
+            "occult-undead"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "49",
+          "confidence": "low",
+          "keys": [
+            "occult-undead"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "5",
+          "confidence": "low",
+          "keys": [
+            "occult-undead"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "50",
+          "confidence": "low",
+          "keys": [
+            "occult-undead"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "51",
+          "confidence": "low",
+          "keys": [
+            "occult-undead"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "52",
+          "confidence": "low",
+          "keys": [
+            "occult-undead"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "53",
+          "confidence": "low",
+          "keys": [
+            "occult-undead"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "54",
+          "confidence": "low",
+          "keys": [
+            "occult-undead"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "55",
+          "confidence": "low",
+          "keys": [
+            "occult-undead"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "56",
+          "confidence": "high",
+          "keys": [
+            "other"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "57",
+          "confidence": "high",
+          "keys": [
+            "other"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "58",
+          "confidence": "high",
+          "keys": [
+            "other"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "59",
+          "confidence": "high",
+          "keys": [
+            "other"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "6",
+          "confidence": "low",
+          "keys": [
+            "occult-undead"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "60",
+          "confidence": "high",
+          "keys": [
+            "other"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "7",
+          "confidence": "low",
+          "keys": [
+            "occult-undead"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "8",
+          "confidence": "low",
+          "keys": [
+            "occult-undead"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "comment": "9",
+          "confidence": "low",
+          "keys": [
+            "occult-undead"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": ""
+        },
+        {
+          "confidence": "low",
+          "created": false,
+          "key": "folklore-only",
+          "kind": "suggestion",
+          "rule": "default"
+        },
+        {
+          "confidence": "low",
+          "key": "occult-undead",
+          "kind": "summary",
+          "rule": "default"
+        },
+        {
+          "confidence": "low",
+          "key": "other",
+          "kind": "summary",
+          "rule": "default"
+        }
+      ],
+      "history": {},
+      "subtopics": [
+        "occult-undead",
+        "other"
+      ]
+    }
+  }
+}

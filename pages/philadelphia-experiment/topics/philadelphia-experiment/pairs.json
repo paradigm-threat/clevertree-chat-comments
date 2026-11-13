@@ -1,0 +1,12 @@
+{
+  "confidence": "high",
+  "links": [],
+  "pairs": [
+    [
+      "experiment-hoax",
+      "ship-displaced"
+    ]
+  ],
+  "read": "experiment-hoax is paired with ship-displaced.",
+  "rule": "default"
+}
