@@ -4,6 +4,11 @@
       "at": "2026-11-13T13:54:45Z",
       "latency_ms": 13.376,
       "slot": "uncategorized"
+    },
+    {
+      "at": "2026-11-13T13:55:04Z",
+      "latency_ms": 28.822,
+      "slot": "invasion-of-privacy"
     }
   ]
 }
