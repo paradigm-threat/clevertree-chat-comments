@@ -2,7 +2,7 @@
 
 Opposing one-liner: national-security
 
-This opposing key is not a directory until a person writes the first words there.
+Someone has already written the first words of this opposing key.
 
 The opposing claim is that the cameras are needed now for national security.
 

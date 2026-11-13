@@ -1,5 +1,10 @@
 {
   "links": [],
-  "pairs": [],
-  "read": "No pairs yet. A suggested counter is not a directory."
+  "pairs": [
+    [
+      "invasion-of-privacy",
+      "national-security"
+    ]
+  ],
+  "read": "invasion-of-privacy is paired with national-security."
 }

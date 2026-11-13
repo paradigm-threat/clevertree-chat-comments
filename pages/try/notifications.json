@@ -14,6 +14,36 @@
       "kind": "suggested-counter",
       "section": "flock-cameras/invasion-of-privacy",
       "subscriber": 1
+    },
+    {
+      "kind": "position",
+      "section": "flock-cameras/invasion-of-privacy",
+      "subscriber": 1
+    },
+    {
+      "kind": "questions",
+      "section": "flock-cameras/invasion-of-privacy",
+      "subscriber": 1
+    },
+    {
+      "kind": "suggested-counter",
+      "section": "flock-cameras/invasion-of-privacy",
+      "subscriber": 1
+    },
+    {
+      "kind": "position",
+      "section": "flock-cameras/national-security",
+      "subscriber": 1
+    },
+    {
+      "kind": "questions",
+      "section": "flock-cameras/national-security",
+      "subscriber": 1
+    },
+    {
+      "kind": "suggested-counter",
+      "section": "flock-cameras/national-security",
+      "subscriber": 1
     }
   ]
 }
