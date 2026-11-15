@@ -2,11 +2,51 @@
   "old_keys": {},
   "pointers": {},
   "topics": {
-    "flock-cameras": {
+    "u-56fe94ead39d8f4d": {
+      "decisions": [
+        {
+          "comment": "1",
+          "confidence": "high",
+          "keys": [
+            "uncategorized"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": "uncategorized"
+        },
+        {
+          "confidence": "low",
+          "key": "uncategorized",
+          "kind": "summary",
+          "rule": "default"
+        }
+      ],
       "history": {},
       "subtopics": [
-        "invasion-of-privacy",
-        "national-security",
+        "uncategorized"
+      ]
+    },
+    "u-fd3188533c292cd2": {
+      "decisions": [
+        {
+          "comment": "1",
+          "confidence": "high",
+          "keys": [
+            "uncategorized"
+          ],
+          "kind": "file",
+          "rule": "default",
+          "starting": "uncategorized"
+        },
+        {
+          "confidence": "low",
+          "key": "uncategorized",
+          "kind": "summary",
+          "rule": "default"
+        }
+      ],
+      "history": {},
+      "subtopics": [
         "uncategorized"
       ]
     }

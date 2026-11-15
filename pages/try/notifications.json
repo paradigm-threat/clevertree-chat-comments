@@ -2,63 +2,33 @@
   "events": [
     {
       "kind": "position",
-      "section": "flock-cameras/invasion-of-privacy",
-      "subscriber": 1
+      "section": "u-fd3188533c292cd2/uncategorized",
+      "subscriber": 48
     },
     {
       "kind": "questions",
-      "section": "flock-cameras/invasion-of-privacy",
-      "subscriber": 1
+      "section": "u-fd3188533c292cd2/uncategorized",
+      "subscriber": 48
     },
     {
       "kind": "suggested-counter",
-      "section": "flock-cameras/invasion-of-privacy",
-      "subscriber": 1
+      "section": "u-fd3188533c292cd2/uncategorized",
+      "subscriber": 48
     },
     {
       "kind": "position",
-      "section": "flock-cameras/invasion-of-privacy",
-      "subscriber": 1
+      "section": "u-56fe94ead39d8f4d/uncategorized",
+      "subscriber": 49
     },
     {
       "kind": "questions",
-      "section": "flock-cameras/invasion-of-privacy",
-      "subscriber": 1
+      "section": "u-56fe94ead39d8f4d/uncategorized",
+      "subscriber": 49
     },
     {
       "kind": "suggested-counter",
-      "section": "flock-cameras/invasion-of-privacy",
-      "subscriber": 1
-    },
-    {
-      "kind": "position",
-      "section": "flock-cameras/national-security",
-      "subscriber": 1
-    },
-    {
-      "kind": "questions",
-      "section": "flock-cameras/national-security",
-      "subscriber": 1
-    },
-    {
-      "kind": "suggested-counter",
-      "section": "flock-cameras/national-security",
-      "subscriber": 1
-    },
-    {
-      "kind": "position",
-      "section": "flock-cameras/uncategorized",
-      "subscriber": 1
-    },
-    {
-      "kind": "questions",
-      "section": "flock-cameras/uncategorized",
-      "subscriber": 1
-    },
-    {
-      "kind": "suggested-counter",
-      "section": "flock-cameras/uncategorized",
-      "subscriber": 1
+      "section": "u-56fe94ead39d8f4d/uncategorized",
+      "subscriber": 49
     }
   ]
 }
