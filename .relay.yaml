@@ -1,0 +1,12 @@
+# Clevertree Chat comments SoT — debate tree on branch `comments`
+name: Clevertree Chat Comments
+description: Standing debate record for Cleverchat and Paradigm Threat review rooms.
+canonical: https://api.clevertree.chat/
+git:
+  branchRules:
+    default:
+      requireSigned: false
+      allowUnsigned: true
+    comments:
+      requireSigned: false
+      allowUnsigned: true
