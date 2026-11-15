@@ -10,3 +10,4 @@ git:
     comments:
       requireSigned: false
       allowUnsigned: true
+
