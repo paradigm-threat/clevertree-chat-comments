@@ -11,3 +11,5 @@ git:
       requireSigned: false
       allowUnsigned: true
 
+
+# mesh peer seed
