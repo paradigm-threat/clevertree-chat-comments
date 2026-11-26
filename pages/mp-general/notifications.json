@@ -1,0 +1,19 @@
+{
+  "events": [
+    {
+      "kind": "position",
+      "section": "mp-general/uncategorized",
+      "subscriber": 103
+    },
+    {
+      "kind": "questions",
+      "section": "mp-general/uncategorized",
+      "subscriber": 103
+    },
+    {
+      "kind": "suggested-counter",
+      "section": "mp-general/uncategorized",
+      "subscriber": 103
+    }
+  ]
+}
