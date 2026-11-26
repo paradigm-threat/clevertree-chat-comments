@@ -14,6 +14,11 @@
       "at": "2026-11-13T14:06:15Z",
       "latency_ms": 27.354,
       "slot": "uncategorized"
+    },
+    {
+      "at": "2026-11-26T17:02:02Z",
+      "latency_ms": 3672.462,
+      "slot": "uncategorized"
     }
   ]
 }
