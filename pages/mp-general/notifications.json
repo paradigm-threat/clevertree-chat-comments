@@ -14,6 +14,21 @@
       "kind": "suggested-counter",
       "section": "mp-general/uncategorized",
       "subscriber": 103
+    },
+    {
+      "kind": "position",
+      "section": "mp-general/other",
+      "subscriber": 105
+    },
+    {
+      "kind": "questions",
+      "section": "mp-general/other",
+      "subscriber": 105
+    },
+    {
+      "kind": "suggested-counter",
+      "section": "mp-general/other",
+      "subscriber": 105
     }
   ]
 }
