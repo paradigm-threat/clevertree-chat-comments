@@ -124,6 +124,16 @@
           "comment": "1",
           "confidence": "high",
           "keys": [
+            "other"
+          ],
+          "kind": "file",
+          "rule": "posted",
+          "starting": "uncategorized"
+        },
+        {
+          "comment": "1",
+          "confidence": "high",
+          "keys": [
             "uncategorized"
           ],
           "kind": "file",
@@ -182,6 +192,12 @@
         },
         {
           "confidence": "low",
+          "key": "other",
+          "kind": "summary",
+          "rule": "posted"
+        },
+        {
+          "confidence": "low",
           "key": "uncategorized",
           "kind": "summary",
           "rule": "posted"
@@ -189,6 +205,7 @@
       ],
       "history": {},
       "subtopics": [
+        "other",
         "uncategorized"
       ]
     }

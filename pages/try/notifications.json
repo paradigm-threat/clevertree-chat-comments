@@ -59,6 +59,21 @@
       "kind": "suggested-counter",
       "section": "web/uncategorized",
       "subscriber": 109
+    },
+    {
+      "kind": "position",
+      "section": "web/other",
+      "subscriber": 113
+    },
+    {
+      "kind": "questions",
+      "section": "web/other",
+      "subscriber": 113
+    },
+    {
+      "kind": "suggested-counter",
+      "section": "web/other",
+      "subscriber": 113
     }
   ]
 }
