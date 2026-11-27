@@ -144,6 +144,16 @@
           "comment": "2",
           "confidence": "high",
           "keys": [
+            "other"
+          ],
+          "kind": "file",
+          "rule": "posted",
+          "starting": "uncategorized"
+        },
+        {
+          "comment": "2",
+          "confidence": "high",
+          "keys": [
             "uncategorized"
           ],
           "kind": "file",
