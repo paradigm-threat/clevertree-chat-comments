@@ -18,6 +18,7 @@
     "112": "3e2f1d8f-84fb-4853-9d1a-8600d2359529",
     "113": "2ec10995-7ae0-4914-9ee3-469e9ee6a86c",
     "114": "f87555d2-169c-483e-bb43-959e05fe553a",
+    "115": "0c24043a-933d-4c20-88da-04ab00c75200",
     "12": "4cf6e23a-4d51-4b60-8e7e-2866b8188c36",
     "13": "33d9adde-b793-4686-a8b7-263480c88ca7",
     "14": "8512b78c-c048-4202-b5fa-f5a0b90b0b98",
@@ -150,6 +151,11 @@
       "id": 80,
       "name": "Anonymous",
       "name_source": "chosen"
+    },
+    "0c24043a-933d-4c20-88da-04ab00c75200": {
+      "id": 115,
+      "name": "Clear Window",
+      "name_source": "generated"
     },
     "0e53424c-93f9-4694-a9a8-b4ceaff7dc8f": {
       "id": 43,
@@ -687,5 +693,5 @@
       "name_source": "chosen"
     }
   },
-  "next_id": 115
+  "next_id": 116
 }
