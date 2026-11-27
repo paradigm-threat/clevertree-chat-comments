@@ -15,6 +15,7 @@
     "11": "23259778-374f-4176-a67c-3b5aa59f111d",
     "110": "ae785af7-6e61-4f48-8366-e2da2d8edf6e",
     "111": "d6aeb43d-ffc2-4c79-b300-29a0bdcc9c7a",
+    "112": "3e2f1d8f-84fb-4853-9d1a-8600d2359529",
     "12": "4cf6e23a-4d51-4b60-8e7e-2866b8188c36",
     "13": "33d9adde-b793-4686-a8b7-263480c88ca7",
     "14": "8512b78c-c048-4202-b5fa-f5a0b90b0b98",
@@ -277,6 +278,11 @@
       "id": 4,
       "name": "aidanbllngs",
       "name_source": "chosen"
+    },
+    "3e2f1d8f-84fb-4853-9d1a-8600d2359529": {
+      "id": 112,
+      "name": "Soft Gavel",
+      "name_source": "generated"
     },
     "3e8ccc8e-1cb6-4cce-95ae-b615b79bf545": {
       "id": 2,
@@ -669,5 +675,5 @@
       "name_source": "chosen"
     }
   },
-  "next_id": 112
+  "next_id": 113
 }
