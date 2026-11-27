@@ -280,6 +280,12 @@
       "kind": "topic",
       "links": []
     },
+    "web": {
+      "aliases": [],
+      "canonical": "web",
+      "kind": "topic",
+      "links": []
+    },
     "zombies-vampires": {
       "aliases": [],
       "canonical": "zombies-vampires",
