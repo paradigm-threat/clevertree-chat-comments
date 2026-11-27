@@ -29,6 +29,21 @@
       "kind": "suggested-counter",
       "section": "u-56fe94ead39d8f4d/uncategorized",
       "subscriber": 49
+    },
+    {
+      "kind": "position",
+      "section": "flock-cameras/other",
+      "subscriber": 1
+    },
+    {
+      "kind": "questions",
+      "section": "flock-cameras/other",
+      "subscriber": 1
+    },
+    {
+      "kind": "suggested-counter",
+      "section": "flock-cameras/other",
+      "subscriber": 1
     }
   ]
 }

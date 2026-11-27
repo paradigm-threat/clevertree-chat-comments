@@ -2,6 +2,74 @@
   "old_keys": {},
   "pointers": {},
   "topics": {
+    "flock-cameras": {
+      "decisions": [
+        {
+          "comment": "1",
+          "confidence": "high",
+          "keys": [
+            "invasion-of-privacy"
+          ],
+          "kind": "file",
+          "rule": "posted",
+          "starting": "uncategorized"
+        },
+        {
+          "comment": "1",
+          "confidence": "high",
+          "keys": [
+            "national-security"
+          ],
+          "kind": "file",
+          "rule": "posted",
+          "starting": "invasion-of-privacy"
+        },
+        {
+          "comment": "1",
+          "confidence": "high",
+          "keys": [
+            "other"
+          ],
+          "kind": "file",
+          "rule": "posted",
+          "starting": "uncategorized"
+        },
+        {
+          "comment": "2",
+          "confidence": "high",
+          "keys": [
+            "invasion-of-privacy"
+          ],
+          "kind": "file",
+          "rule": "posted",
+          "starting": "uncategorized"
+        },
+        {
+          "confidence": "high",
+          "key": "invasion-of-privacy",
+          "kind": "summary",
+          "rule": "posted"
+        },
+        {
+          "confidence": "high",
+          "key": "national-security",
+          "kind": "summary",
+          "rule": "posted"
+        },
+        {
+          "confidence": "low",
+          "key": "other",
+          "kind": "summary",
+          "rule": "posted"
+        }
+      ],
+      "history": {},
+      "subtopics": [
+        "invasion-of-privacy",
+        "national-security",
+        "other"
+      ]
+    },
     "u-56fe94ead39d8f4d": {
       "decisions": [
         {
@@ -11,14 +79,14 @@
             "uncategorized"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": "uncategorized"
         },
         {
           "confidence": "low",
           "key": "uncategorized",
           "kind": "summary",
-          "rule": "default"
+          "rule": "posted"
         }
       ],
       "history": {},
@@ -35,14 +103,14 @@
             "uncategorized"
           ],
           "kind": "file",
-          "rule": "default",
+          "rule": "posted",
           "starting": "uncategorized"
         },
         {
           "confidence": "low",
           "key": "uncategorized",
           "kind": "summary",
-          "rule": "default"
+          "rule": "posted"
         }
       ],
       "history": {},

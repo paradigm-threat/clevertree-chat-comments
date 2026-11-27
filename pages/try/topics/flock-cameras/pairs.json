@@ -1,4 +1,5 @@
 {
+  "confidence": "high",
   "links": [],
   "pairs": [
     [
@@ -6,5 +7,6 @@
       "national-security"
     ]
   ],
-  "read": "invasion-of-privacy is paired with national-security."
+  "read": "invasion-of-privacy is paired with national-security.",
+  "rule": "posted"
 }
