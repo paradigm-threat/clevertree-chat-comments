@@ -1,0 +1,19 @@
+{
+  "events": [
+    {
+      "kind": "position",
+      "section": "ga-savannah-cat-rescue/uncategorized",
+      "subscriber": 117
+    },
+    {
+      "kind": "questions",
+      "section": "ga-savannah-cat-rescue/uncategorized",
+      "subscriber": 117
+    },
+    {
+      "kind": "suggested-counter",
+      "section": "ga-savannah-cat-rescue/uncategorized",
+      "subscriber": 117
+    }
+  ]
+}
