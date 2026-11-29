@@ -35,6 +35,26 @@
           "starting": "uncategorized"
         },
         {
+          "comment": "4",
+          "confidence": "high",
+          "keys": [
+            "uncategorized"
+          ],
+          "kind": "file",
+          "rule": "posted",
+          "starting": "uncategorized"
+        },
+        {
+          "comment": "5",
+          "confidence": "high",
+          "keys": [
+            "uncategorized"
+          ],
+          "kind": "file",
+          "rule": "posted",
+          "starting": "uncategorized"
+        },
+        {
           "confidence": "low",
           "key": "uncategorized",
           "kind": "summary",
