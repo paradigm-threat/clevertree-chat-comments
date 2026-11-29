@@ -55,6 +55,36 @@
           "starting": "uncategorized"
         },
         {
+          "comment": "6",
+          "confidence": "high",
+          "keys": [
+            "uncategorized"
+          ],
+          "kind": "file",
+          "rule": "posted",
+          "starting": "uncategorized"
+        },
+        {
+          "comment": "7",
+          "confidence": "high",
+          "keys": [
+            "uncategorized"
+          ],
+          "kind": "file",
+          "rule": "posted",
+          "starting": "uncategorized"
+        },
+        {
+          "comment": "8",
+          "confidence": "high",
+          "keys": [
+            "uncategorized"
+          ],
+          "kind": "file",
+          "rule": "posted",
+          "starting": "uncategorized"
+        },
+        {
           "confidence": "low",
           "key": "uncategorized",
           "kind": "summary",
